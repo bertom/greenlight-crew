@@ -1,23 +1,27 @@
-# Start here
+# Your first conversation
 
-## 1. Open a conversation
+## Bring one idea
 
-If someone sent you a workspace link, open it in your own account. Type **“Help me get started.”** You can use those words in your language. If a link opens a file listing instead of a chat, ask the person who sent it for the **chat link for your business**.
+Open [ChatGPT](https://chatgpt.com/) or an AI chat you already use. A free chat account is enough to explore a request. You can start on your phone. You don't need a GitHub account, a website or a paid AI plan for this step.
 
-If you only have the starter files, open your usual AI chat. Attach this guide if the chat accepts files, or paste the message below. The chat can guide setup before it has access to a project.
+Paste this and replace the last line with something you'd like help with:
 
-> Help me set up Greenlight Crew for my business. Guide me one step at a time in my language. First check whether you can read AGENTS.md from my own workspace, and tell me what you actually found. If you cannot, help me connect a private working copy or give me a short message to forward to the person who manages my accounts. End each reply with where we are, what you need from me, and what happens next.
+> Help me use Greenlight Crew: https://github.com/bertom/greenlight-crew. Guide me one step at a time in my language. Ask me one question about what I want to achieve. Show me the simplest option and its cost before asking me to set anything up. End each reply with where we are, what you need from me, and what happens next.
+>
+> I run a ceramics studio. People message me about workshops. Could that be easier?
 
-## 2. Connect your working copy
+If the chat can't open the link, paste the text of this page into the chat. The first useful result can be as small as a decision about what your website should say. Starting a conversation doesn't connect any accounts.
 
-The crew will ask whether you manage your own accounts or someone helps you. If someone helps, you can send them this message:
+## Keep the plan when you're ready
 
-> Please set up a private Greenlight Crew workspace for my business using the setup guide. Send me the chat link and tell me which account to sign in with. I want to start by exploring an idea.
+You can ask for a short summary to keep yourself. When you want the crew to carry decisions into future chats, say **“Help me save this for next time.”**
 
-If you manage the setup yourself, follow the agent's prompts or open the [setup guide](guides/setup.md). Sign in and grant access on the provider's own screen. Keep passwords, private keys and sign-in codes out of chat. If a screen looks different, describe its heading and buttons.
+The crew will guide you through creating or connecting a private GitHub copy for your business. If you manage it yourself, a free GitHub account covers the private copy. If someone manages it for you, they can create it and arrange your access. The AI tool doing the saving needs permission to write there. You'll check that a fresh conversation can recover your first decision.
 
-## 3. Bring one real request
+If someone already set this up, open the business chat they gave you and ask what it can read and save. If you see a list of files instead, you can still start with the message above.
 
-Try “I want people to find my new collection.” You can also say “I already have a site and want to change one thing.” The crew will ask about the decision that matters most for that request. It will save what you confirm and show you how to pick up later.
+## Get a preview or publish
 
-Each reply ends with **Status**, **Your part** and **Next** in your language. You can reply in your own words, change direction, pause, or ask “What have I approved so far?”
+When you ask to build something, the crew checks what your current tools can do. For a website preview, it needs a connected tool that can edit the project and run it. You can review the result in your browser. If a new subscription or service would help, the crew explains the price, whether it repeats, and what your current setup can already do. You approve the work and later decide whether the result goes live.
+
+[See example costs](README.md#what-might-i-need-later) or give the [technical setup guide](guides/setup.md) to the person who manages your accounts. Sign in on the provider's own screen. Keep passwords and sign-in codes out of chat.

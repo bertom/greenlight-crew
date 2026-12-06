@@ -4,7 +4,7 @@ Setup has three milestones. Record the last verified milestone, evidence, next p
 
 ## 1. Open the right workspace
 
-Ask whether the owner has a workspace link or is starting from the template. If someone manages their accounts, offer the short handoff in [Start here](../START-HERE.md). If the owner manages setup, give them the next provider action only. Describe the expected screen and the minimum access needed. If their provider or interface is unknown, ask which screen they see before suggesting a button.
+A first conversation can start from the public repository URL in the owner's existing AI chat. Offer advice there. Begin this setup when the owner wants decisions saved or asks for work that requires a connection. Check whether a private business workspace already exists. If someone manages the owner's accounts, offer a message they can forward: “Please help me connect a private Greenlight Crew copy for my business and send me the chat link when it is ready.” If the owner manages setup, give them the next provider action only. Describe the expected screen and the minimum access needed. If their provider or interface is unknown, ask which screen they see before suggesting a button.
 
 The person doing setup creates a private copy for this business. On GitHub, use **Use this template** if offered and choose a private repository. With a ZIP, extract it, create a private repository and upload the extracted contents with README.md and AGENTS.md at the root. When adding to an existing project, review on a separate branch and merge existing instructions carefully.
 

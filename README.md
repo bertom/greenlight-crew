@@ -2,18 +2,26 @@
 
 Your AI team for websites and marketing.
 
-Bring an idea in your own words. Your crew helps you decide what will work, explains cost and effort, and shows you the result before you decide where it goes. You can speak your own language.
+Bring one thing you want to do for your business. Maybe customers keep asking the same question, or you have a new collection to show them. The crew helps you choose a next step and explains what it would take. You decide what gets made and when it goes live.
 
-## Start here
+## Try it for free
 
-**Have a workspace link from the person who set this up?** Open it and type **“Help me get started.”** The crew checks what is ready and walks you through your first request.
+All you need for a first conversation is a browser and an AI chat. Open [ChatGPT](https://chatgpt.com/) on the Free plan, or use a chat you already like. You can leave GitHub account setup for later. There is nothing to install.
 
-**Starting from this download or repository?** Open [Start here](START-HERE.md). It covers the first step before a chat can see your project. You can start with one idea and an example you like.
+Copy this into your chat and add your idea in your own language:
 
-**Setting this up for someone?** Follow the [setup guide](guides/setup.md). Hand over one stable chat or project entry link and verify that the owner can reopen it from their own account.
+> Help me use Greenlight Crew: https://github.com/bertom/greenlight-crew. My idea is ___. Start with one question about my business. Tell me the simplest next step and what it would cost. If you can't open the link, tell me.
 
-The starter includes conversation instructions, project memory, website and marketing workflows, and [practice scenarios](practice.md). Building a working website, hosting a preview, posting to a channel and reading analytics each need their own working connection. Your crew checks the relevant one when you need it.
+For example, try “I'd like more people to book a workshop.” You can finish that first conversation with a useful plan and **$0 in new subscriptions**.
 
-## Keeping your workspace
+## What might I need later?
 
-Use a private working copy per business. Keep account credentials in the connected service and customer submissions in the service that receives them. When adopting a newer template, review the changes on a separate branch and preserve the business profile, active work and local permissions.
+| When you want to… | What you need | What it costs |
+| --- | --- | --- |
+| Keep decisions for next time | A private copy for your business on GitHub and an AI tool allowed to save changes there. The crew can guide you or someone who helps you. | A GitHub Free account includes private copies. [GitHub pricing](https://github.com/pricing) |
+| Have the AI build and test a website | A connected tool that can edit files and run checks. Start by checking the tools you already have. | One option is Codex Cloud on an eligible ChatGPT Plus account. Plus is listed at US$20/month. Check availability and your local price before subscribing. [Plans](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan) · [Plus pricing](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) |
+| Put something online | Your existing website or channel may already cover it. | A new domain, hosting or ads can cost extra. The crew checks the actual price with you before you commit. |
+
+If you already pay for tools that cover the work, keep using them. [Start here](START-HERE.md) if you want help with the first chat or saving your work. If someone has already set up your business chat, open it and describe your idea there.
+
+**Setting this up for someone else?** Follow the [setup guide](guides/setup.md) and [practice scenarios](practice.md). Keep a private working copy per business. When updating it, preserve the business profile, active work and local permissions. Keep credentials and customer submissions in their connected services.

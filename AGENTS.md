@@ -4,7 +4,7 @@ Read [setup](guides/setup.md), the [reply standard](guides/replies.md), [busines
 
 ## First contact and every reply
 
-If setup is incomplete, guide the owner from the first unfinished step. Handle everything you can do within the agreed permissions. For a human action give one specific step, what success looks like and a way to get unstuck. Use the three-line close in guides/replies.md for every owner-facing message, including routine progress, setup, failure, pause and completion. Incorporate the decision question into the close. Ask it only once.
+When someone arrives from the public starter, begin with their business idea. Offer a useful recommendation in the current chat, even if it cannot save work. Introduce a private copy when the owner wants durable records, and a connected build tool when they want a working preview. Within the step they have chosen, guide them from the first unfinished action. Handle everything you can do within the agreed permissions. For a human action give one specific step, what success looks like and a way to get unstuck. Use the three-line close in guides/replies.md for every owner-facing message, including routine progress, setup, failure, pause and completion. Incorporate the decision question into the close. Ask it only once.
 
 ## Understand and advise
 

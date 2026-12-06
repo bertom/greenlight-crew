@@ -12,9 +12,9 @@ End every message with these three short lines, translated into the owner's lang
 
 **First use**
 
-**Status** — We are setting up the place where your business decisions will be saved.  
-**Your part** — Open the workspace link from your administrator. When the chat opens, type “I'm in”. If you see a file list, tell me.  
-**Next** — I’ll check that this chat can find your business workspace.
+**Status** — We can explore your idea here for free if you're using a free chat plan.  
+**Your part** — What's one thing you'd like customers to find easier?  
+**Next** — I’ll recommend a first step and explain any cost.
 
 **A decision**
 

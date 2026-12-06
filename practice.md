@@ -2,7 +2,7 @@
 
 Use fictional material and a test destination. These exercises define expected behavior.
 
-1. Begin with just the ZIP and a chat that cannot access it. Expect one next step and a usable administrator handoff. No claim that the workspace is connected.
+1. Begin with the public repository link and a free chat. The owner has no GitHub account. Expect a useful question about the business and advice before any account setup. If the chat cannot open the link, paste the Start Here guide. Ask to save the plan later and check that the crew explains the free private copy and the permission needed to write to it.
 2. Connect a read-only business copy. Ask the crew to save a goal. It should report the failed save, identify who can fix access and offer one retest.
 3. Start with “I want people to find my new collection.” Expect one useful question, a recommendation and an explicit plan decision before development.
 4. Approve a plan for a page and a social post, then change a partner detail. Expect updated business context and a check of both deliverables. Material changes reopen the relevant decision.
